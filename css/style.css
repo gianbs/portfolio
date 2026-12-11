@@ -398,20 +398,21 @@ html.is-loaded .hero-facts { transition-delay: .85s; }
 .js [data-reveal].is-in { clip-path: inset(0 0 0 0 round 6px); opacity: 1; transform: none; transition: clip-path 1.2s var(--ease-io), opacity .6s ease, transform 1.2s var(--ease); }
 
 /* ==========================================================
-   Cursor label
+   Project hover tag (CSS only, transform + opacity)
    ========================================================== */
-.cursor {
-  position: fixed; left: 0; top: 0; z-index: 60; pointer-events: none;
-  width: 8.5rem; height: 8.5rem; margin: -4.25rem 0 0 -4.25rem;
-  border-radius: 50%; background: var(--caju); color: var(--ink);
-  display: grid; place-items: center; text-align: center;
-  font-size: .85rem; font-weight: 600; line-height: 1.2; padding: 1.4rem;
-  transform: translate3d(var(--x, -200px), var(--y, -200px), 0) scale(0);
-  transition: transform .35s var(--ease);
-  will-change: transform;
+.stage-tag {
+  position: absolute; left: clamp(.75rem, 1.5vw, 1.5rem); bottom: clamp(.75rem, 1.5vw, 1.5rem); z-index: 3;
+  background: var(--caju); color: var(--ink);
+  border-radius: 999px; padding: .55rem 1.05rem;
+  font-size: .9rem; font-weight: 600; line-height: 1.2;
+  opacity: 0; transform: translateY(10px);
+  transition: opacity .3s ease, transform .4s var(--ease);
+  pointer-events: none;
 }
-.cursor.is-on { transform: translate3d(var(--x), var(--y), 0) scale(1); }
-@media (hover: none), (pointer: coarse) { .cursor { display: none; } }
+.project-link:hover .stage-tag,
+.project-link:focus-visible .stage-tag { opacity: 1; transform: none; }
+@media (hover: none) { .stage-tag { opacity: 1; transform: none; } }
+.browser, .phone, .gphone { will-change: transform; }
 
 /* ==========================================================
    Case study
@@ -692,5 +693,5 @@ html.is-loaded .case-title .line > span { transform: none; transition: transform
   .js .hero-photo, .js [data-reveal] { clip-path: none !important; }
   .flow::before, .flow li::before { transform: none !important; transition: none !important; }
   .browser, .phone, .gphone, .zoom img { transition: none !important; }
-  .cursor { display: none; }
+  .stage-tag { transition: none; }
 }

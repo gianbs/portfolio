@@ -73,31 +73,6 @@
     revealables.forEach(el => el.classList.add('is-in'));
   }
 
-  /* ---------- Cursor label on project ---------- */
-  const targets = document.querySelectorAll('[data-cursor]');
-  if (targets.length && window.matchMedia('(hover: hover) and (pointer: fine)').matches && !reduce) {
-    const c = document.createElement('div');
-    c.className = 'cursor';
-    c.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(c);
-    let x = -200, y = -200, tx = x, ty = y, raf;
-    const loop = () => {
-      x += (tx - x) * 0.18; y += (ty - y) * 0.18;
-      c.style.setProperty('--x', `${x}px`); c.style.setProperty('--y', `${y}px`);
-      raf = requestAnimationFrame(loop);
-    };
-    targets.forEach(t => {
-      t.addEventListener('mouseenter', e => {
-        c.textContent = t.dataset.cursor;
-        x = tx = e.clientX; y = ty = e.clientY;
-        c.classList.add('is-on');
-        cancelAnimationFrame(raf); loop();
-      });
-      t.addEventListener('mousemove', e => { tx = e.clientX; ty = e.clientY; });
-      t.addEventListener('mouseleave', () => { c.classList.remove('is-on'); setTimeout(() => cancelAnimationFrame(raf), 350); });
-    });
-  }
-
   /* ---------- Lightbox ---------- */
   const zooms = document.querySelectorAll('.zoom');
   if (zooms.length && typeof HTMLDialogElement === 'function') {
