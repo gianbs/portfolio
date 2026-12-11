@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GeoTop, estudo de caso | Gianluca Brito</title>
+  <meta name="description" content="Estudo de caso: app de medição de terrenos e memorial descritivo, com pesquisa e testes de usabilidade com o cliente. Product design por Gianluca Brito.">
+  <meta name="theme-color" content="#F2F4F3">
+  <meta property="og:title" content="GeoTop, estudo de caso">
+  <meta property="og:description" content="Do campo ao cartório: pesquisa, protótipo e teste de usabilidade de um app de topografia.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://gianbs.github.io/portfolio/assets/og.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try { if (sessionStorage.getItem('gb-intro')) document.documentElement.classList.add('intro-seen'); } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="loader" aria-hidden="true">
+    <svg class="loader-mark" viewBox="170 125 710 830" fill="none" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+      <path pathLength="1" d="M602.5,372 C565,328 508,307 442,307 C305,307 201.5,408 201.5,541 C201.5,674 305,773 442,773 C505,773 562,750 602.5,710 V570 H520"/>
+      <path pathLength="1" d="M465.5,300 V154 H610 C715,154 794.5,235 794.5,345 C794.5,415 742,478 668,508"/>
+      <path pathLength="1" d="M672,572 C746,600 794.5,665 794.5,740 C794.5,845 712,924 612,924 H465.5 V782"/>
+      <circle cx="827.5" cy="890" r="31"/>
+    </svg>
+    <span class="loader-name">Gianluca Brito, product design</span>
+    <span class="loader-count">0</span>
+  </div>
+
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Gianluca Brito, página inicial">
+        <svg class="brand-mark" viewBox="170 125 710 830" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M602.5,372 C565,328 508,307 442,307 C305,307 201.5,408 201.5,541 C201.5,674 305,773 442,773 C505,773 562,750 602.5,710 V570 H520"/>
+          <path d="M465.5,300 V154 H610 C715,154 794.5,235 794.5,345 C794.5,415 742,478 668,508"/>
+          <path d="M672,572 C746,600 794.5,665 794.5,740 C794.5,845 712,924 612,924 H465.5 V782"/>
+          <circle cx="827.5" cy="890" r="34"/>
+        </svg>
+        <span class="brand-word" aria-hidden="true">
+          <span class="brand-name"><b>gianluca</b>brito<i>.</i></span>
+          <span class="brand-sub">product design</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="./#projetos">Projetos</a>
+        <a href="./#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a class="nav-cv" href="assets/curriculo-gianluca-brito.pdf" target="_blank" rel="noopener">Currículo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <article>
+      <header class="case-hero">
+        <div class="wrap">
+          <a class="back" href="./">Voltar para o início</a>
+          <h1 class="case-title case-title--single" aria-label="GeoTop">
+            <span class="line" aria-hidden="true"><span>GeoTop</span></span>
+          </h1>
+          <div class="case-intro">
+            <p class="lede">App para engenheiros e agrimensores medirem terrenos no campo, mesmo sem sinal, e saírem de lá com o memorial descritivo pronto para o cartório.</p>
+            <dl class="case-meta">
+              <div><dt>Papel</dt><dd>Pesquisa com o cliente, UX, UI e testes de usabilidade</dd></div>
+              <div><dt>Período</dt><dd>2026</dd></div>
+              <div><dt>Plataforma</dt><dd>App mobile, Android</dd></div>
+              <div><dt>Usuários</dt><dd>Engenheiros, agrimensores e profissionais de crédito rural</dd></div>
+              <div><dt>Ferramentas</dt><dd>Figma</dd></div>
+            </dl>
+          </div>
+        </div>
+      </header>
+
+      <div class="wrap">
+        <div class="case-cover">
+          <div class="project-stage project-stage--geo" data-reveal data-parallax-host>
+            <div class="gphone gphone--a" data-speed="0.18"><img src="assets/geotop/home.webp" width="540" height="1200" alt="Tela inicial com levantamentos e primeiros passos"></div>
+            <div class="gphone gphone--b" data-speed="-0.25"><img src="assets/geotop/map.webp" width="540" height="1200" alt="Perímetro do terreno marcado sobre imagem de satélite"></div>
+            <div class="gphone gphone--c" data-speed="0.18"><img src="assets/geotop/dados.webp" width="540" height="1200" alt="Memorial descritivo gerado a partir dos vértices"></div>
+          </div>
+        </div>
+
+        <section class="block">
+          <h2>O contexto</h2>
+          <div class="block-body">
+            <p class="big">Um levantamento de terreno começa no mato e termina no cartório.</p>
+            <p>No meio do caminho, o engenheiro marca os vértices do perímetro com GPS, passa as coordenadas para uma planilha, calcula azimutes e distâncias e monta o memorial descritivo no formato que o INCRA e o cartório aceitam. Cada troca de ferramenta é uma chance de erro, e o erro só aparece quando o documento volta recusado.</p>
+            <p>O cliente queria esse caminho inteiro no celular. O primeiro passo foi entender como ele trabalha hoje.</p>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>Pesquisa com o cliente</h2>
+          <div class="block-body">
+            <p>Antes de desenhar qualquer tela, passei pelo trabalho do cliente do começo ao fim, com ele.</p>
+          </div>
+          <ol class="method">
+            <li><h3>Entrevistas sobre o fluxo real</h3><p>Conversamos sobre cada etapa de um levantamento, do planejamento no escritório à entrega no cartório, e sobre onde cada etapa costuma dar errado.</p></li>
+            <li><h3>Análise dos documentos que ele já usa</h3><p>A planilha de coordenadas que vai para o CAD e o modelo de memorial aceito pelos cartórios viraram o padrão do que o app precisa gerar, campo por campo.</p></li>
+            <li><h3>Requisitos validados com ele</h3><p>Tudo virou o Documento de Requisitos do Sistema: 6 requisitos funcionais, 5 não funcionais e regras de interface para uso em campo, revisado e aprovado pelo cliente antes do protótipo.</p></li>
+          </ol>
+          <div class="docs">
+            <div class="docs-pages">
+              <div data-reveal><button class="zoom" type="button" aria-label="Ampliar página 1 do documento de requisitos"><img src="assets/geotop/srs-1.webp" width="910" height="1287" loading="lazy" alt="Página 1 do documento de requisitos do GeoTop"></button></div>
+              <div data-reveal><button class="zoom" type="button" aria-label="Ampliar página 2 do documento de requisitos"><img src="assets/geotop/srs-2.webp" width="910" height="1287" loading="lazy" alt="Página 2 do documento de requisitos do GeoTop"></button></div>
+            </div>
+            <p class="docs-note"><strong>Documento de requisitos, versão 2.0</strong>Escrito a partir das entrevistas e dos modelos do cliente. Até a regra de formatação do CSV, com ponto como separador decimal, saiu da planilha que ele usa no CAD.</p>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>O que a pesquisa mostrou</h2>
+          <div class="block-body">
+            <p>Quatro restrições do trabalho de campo guiaram todas as decisões de interface.</p>
+          </div>
+          <div class="decisions">
+            <div><h3>No campo não tem sinal</h3><p>Medir, calcular e gerar o memorial precisam funcionar offline. A nuvem sincroniza quando o sinal voltar, e o mapa da região pode ser baixado antes de sair.</p></div>
+            <div><h3>Uma mão ocupada, sol na tela</h3><p>Alto contraste, botões grandes na parte de baixo e a ação principal sempre no mesmo lugar: adicionar ponto.</p></div>
+            <div><h3>O documento é o produto</h3><p>O que importa é o memorial que o cartório aceita e o CSV que abre no CAD sem retrabalho. Uma vírgula no lugar do ponto quebra a importação.</p></div>
+            <div><h3>O dia de campo é longo</h3><p>Meta de 8 horas de bateria e gravação a cada vértice, para nada se perder se o celular desligar no meio do levantamento.</p></div>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>Protótipo e teste de interface</h2>
+          <div class="block-body">
+            <p>Montei um protótipo navegável no Figma com o fluxo completo e testei com o cliente tela a tela. Ele fez as tarefas de um levantamento real, falando em voz alta o que esperava encontrar em cada passo:</p>
+            <ol class="tasks">
+              <li>Criar um levantamento para um cliente.</li>
+              <li>Marcar o perímetro pela mira e pelo GPS.</li>
+              <li>Corrigir um vértice marcado no lugar errado.</li>
+              <li>Dizer com quem cada trecho do perímetro confronta.</li>
+              <li>Exportar o memorial e o CSV.</li>
+            </ol>
+            <p>O teste ajustou vocabulário e hierarquia. Os termos do app passaram a ser os do engenheiro (vértice, confrontante, matrícula, CCIR), e o que ele confere primeiro, área em hectares, perímetro e número de vértices, subiu para o topo do painel do mapa.</p>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>Teste de usabilidade em campo</h2>
+          <div class="block-body">
+            <p>Com o app funcionando, o teste saiu do escritório. O cliente usou o GeoTop em levantamentos de verdade e cada rodada terminou com uma lista do que travou. Estas foram as mudanças mais importantes.</p>
+          </div>
+
+          <div class="finding">
+            <div class="finding-text">
+              <h3>O GPS do celular reprovava pontos demais</h3>
+              <dl>
+                <dt class="seen">O que vimos</dt>
+                <dd>O corte fixo de 3 metros do requisito original descartava leituras demais do GPS do celular, e o vértice demorava ou nem chegava a ser gravado.</dd>
+                <dt class="changed">O que mudou</dt>
+                <dd>A precisão virou uma opção de 3, 5 ou 10 metros, com 5 como padrão. O painel mostra quantas leituras foram descartadas, e cada vértice por GPS é a média de 10 leituras aceitas.</dd>
+              </dl>
+            </div>
+            <div class="finding-shots">
+              <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar opções do mapa"><img src="assets/geotop/opcoes.webp" width="540" height="1200" loading="lazy" alt="Menu do mapa com precisão do GPS e reiniciar GPS"></button><figcaption>Precisão ajustável e reiniciar GPS</figcaption></figure>
+              <figure aria-hidden="true"></figure>
+            </div>
+          </div>
+
+          <div class="finding">
+            <div class="finding-text">
+              <h3>Com sinal fraco, parecia que o app tinha travado</h3>
+              <dl>
+                <dt class="seen">O que vimos</dt>
+                <dd>Quando a precisão caía, a posição sumia do mapa e não havia como saber se o GPS ainda estava ligado.</dd>
+                <dt class="changed">O que mudou</dt>
+                <dd>A bolinha azul da posição aparece sempre, com qualquer precisão. O GPS religa sozinho se o aparelho parar de mandar posição, e o menu ganhou a opção de reiniciá-lo.</dd>
+              </dl>
+            </div>
+            <div class="finding-shots">
+              <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar mapa"><img src="assets/geotop/map.webp" width="540" height="1200" loading="lazy" alt="Mapa com a posição atual em azul e o perímetro marcado"></button><figcaption>Posição sempre visível</figcaption></figure>
+              <figure aria-hidden="true"></figure>
+            </div>
+          </div>
+
+          <div class="finding">
+            <div class="finding-text">
+              <h3>No primeiro uso, ele não sabia por onde começar</h3>
+              <dl>
+                <dt class="seen">O que vimos</dt>
+                <dd>A mira no centro do mapa e a diferença entre marcar pela mira e pelo GPS não ficavam claras sem alguém explicar.</dd>
+                <dt class="changed">O que mudou</dt>
+                <dd>Um tutorial de três dicas no próprio mapa, uma lista de primeiros passos na tela inicial e um levantamento de exemplo para explorar antes de ir a campo.</dd>
+              </dl>
+            </div>
+            <div class="finding-shots">
+              <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar dica 1"><img src="assets/geotop/tut1.webp" width="540" height="1200" loading="lazy" alt="Dica 1: posicione a mira"></button><figcaption>Posicione a mira</figcaption></figure>
+              <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar dica 3"><img src="assets/geotop/tut3.webp" width="540" height="1200" loading="lazy" alt="Dica 3: corrija sem medo"></button><figcaption>Corrija sem medo</figcaption></figure>
+              <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar tela inicial"><img src="assets/geotop/home.webp" width="540" height="1200" loading="lazy" alt="Tela inicial com a lista de primeiros passos"></button><figcaption>Primeiros passos</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="finding">
+            <div class="finding-text">
+              <h3>Medo de estragar o levantamento ao editar</h3>
+              <dl>
+                <dt class="seen">O que vimos</dt>
+                <dd>Corrigir um vértice parecia arriscado: não havia como voltar atrás nem conferir lado a lado o que tinha mudado.</dd>
+                <dt class="changed">O que mudou</dt>
+                <dd>Desfazer, navegação ponto a ponto com azimute e distância de cada lado, e inserção de vértice pelo “+” no meio do lado. Cada alteração é salva na hora.</dd>
+              </dl>
+            </div>
+            <div class="finding-shots">
+              <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar painel de detalhes"><img src="assets/geotop/detalhes.webp" width="540" height="1200" loading="lazy" alt="Painel com navegação ponto a ponto, inserir após, excluir e desfazer"></button><figcaption>Ponto a ponto, inserir e desfazer</figcaption></figure>
+              <figure aria-hidden="true"></figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>Do campo ao cartório</h2>
+          <div class="block-body">
+            <p>Depois de medir, as outras duas abas fecham o trabalho sem sair do app.</p>
+          </div>
+          <div class="phone-row">
+            <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar confrontantes"><img src="assets/geotop/limites.webp" width="540" height="1200" loading="lazy" alt="Lista de trechos do perímetro com confrontantes coloridos"></button><figcaption><strong>Confrontantes</strong>Toque nos trechos, um ou vários, e diga com quem confrontam. Cada vizinho ganha uma cor no croqui.</figcaption></figure>
+            <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar memorial"><img src="assets/geotop/dados.webp" width="540" height="1200" loading="lazy" alt="Memorial descritivo montado automaticamente"></button><figcaption><strong>Memorial descritivo</strong>O texto se monta sozinho a partir dos vértices e confrontantes, em PDF para imprimir ou DOCX para editar.</figcaption></figure>
+            <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar mapas offline"><img src="assets/geotop/mapas.webp" width="540" height="1200" loading="lazy" alt="Tela de mapas offline"></button><figcaption><strong>Mapas offline</strong>A região do levantamento é baixada antes de ir a campo, para o mapa funcionar sem sinal.</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>Onde está hoje</h2>
+          <div class="block-body">
+            <p class="big">A versão 1.0 faz o caminho inteiro no celular: medir sem internet, atribuir confrontantes, gerar o memorial em PDF ou DOCX e exportar CSV, KML e KMZ, tudo processado no próprio aparelho.</p>
+          </div>
+        </section>
+
+        <nav class="next" aria-label="Continuar">
+          <p>Próximo estudo de caso</p>
+          <a href="comanda-facil.html">Comanda Fácil</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+  <footer class="contact" id="contato">
+    <div class="wrap">
+      <h2 class="contact-title">Tem um produto para desenhar? Vamos conversar.</h2>
+      <a class="contact-mail" href="mailto:gianbrito10@gmail.com">gianbrito10@gmail.com</a>
+      <ul class="contact-links">
+        <li><a class="u-link" href="https://www.linkedin.com/in/gianluca-brito-da-silva-31a001226/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a class="u-link" href="https://wa.me/5588999213150" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a class="u-link" href="assets/curriculo-gianluca-brito.pdf" target="_blank" rel="noopener">Currículo em PDF</a></li>
+      </ul>
+      <div class="contact-foot">
+        <span class="lockup" aria-label="Gianluca Brito, product design">
+          <svg viewBox="170 125 710 830" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M602.5,372 C565,328 508,307 442,307 C305,307 201.5,408 201.5,541 C201.5,674 305,773 442,773 C505,773 562,750 602.5,710 V570 H520"/>
+            <path d="M465.5,300 V154 H610 C715,154 794.5,235 794.5,345 C794.5,415 742,478 668,508"/>
+            <path d="M672,572 C746,600 794.5,665 794.5,740 C794.5,845 712,924 612,924 H465.5 V782"/>
+            <circle cx="827.5" cy="890" r="33"/>
+          </svg>
+          <span class="brand-word" aria-hidden="true">
+            <span class="brand-name"><b>gianluca</b>brito<i>.</i></span>
+            <span class="brand-sub">product design</span>
+          </span>
+        </span>
+        <span>© 2026 Gianluca Brito. Feito em Acopiara, Ceará.</span>
+        <a class="to-top u-link" href="#conteudo">Voltar ao topo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
