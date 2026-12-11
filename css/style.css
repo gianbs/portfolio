@@ -350,6 +350,13 @@ html.is-loaded .hero-facts { transition-delay: .85s; }
   .about-main, .about-side { grid-column: 1 / -1; }
 }
 
+.process { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gutter); }
+.process > div { border-top: 2px solid var(--anil); padding-top: 1rem; }
+.process h3 { font-size: var(--fs-md); font-weight: 600; letter-spacing: -0.02em; margin-bottom: .9rem; }
+.process .bullets { font-size: .97rem; color: var(--ink-2); gap: .55rem; }
+@media (max-width: 560px) { .process { grid-template-columns: 1fr; gap: 2rem; } }
+.about-note { font-size: var(--fs-sm); color: var(--muted); border-left: 2px solid var(--caju); padding-left: .9rem; }
+
 /* ==========================================================
    Contact
    ========================================================== */
