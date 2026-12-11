@@ -464,6 +464,14 @@ html.is-loaded .case-title .line > span { transform: none; transition: transform
 .block-body strong { color: var(--ink); font-weight: 600; }
 @media (max-width: 900px) { .block > h2, .block-body { grid-column: 1 / -1; } }
 
+.results {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem;
+  margin: .75rem 0 .5rem; padding: 1.25rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.results dt { font-family: var(--display); font-size: var(--fs-lg); font-weight: 500; letter-spacing: -0.03em; color: var(--anil); line-height: 1.1; margin-bottom: .35rem; }
+.results dd { font-size: .95rem; color: var(--ink-2); line-height: 1.45; }
+@media (max-width: 560px) { .results { grid-template-columns: 1fr; gap: 1rem; } }
+
 .bullets { display: grid; gap: .7rem; }
 .bullets li { padding-left: 1.4rem; position: relative; }
 .bullets li::before { content: ""; position: absolute; left: 0; top: .72em; width: .55rem; height: 1px; background: var(--ink); }
