@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comanda Fácil, estudo de caso | Gianluca Brito</title>
+  <meta name="description" content="Estudo de caso: comanda digital e delivery pelo link para restaurantes, bares e lanchonetes. Product design por Gianluca Brito.">
+  <meta name="theme-color" content="#F2F4F3">
+  <meta property="og:title" content="Comanda Fácil, estudo de caso">
+  <meta property="og:description" content="Como um pedido passa do celular do garçom para a cozinha e o caixa, sem papel.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://gianbs.github.io/portfolio/assets/og.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try { if (sessionStorage.getItem('gb-intro')) document.documentElement.classList.add('intro-seen'); } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="loader" aria-hidden="true">
+    <svg class="loader-mark" viewBox="170 125 710 830" fill="none" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+      <path pathLength="1" d="M602.5,372 C565,328 508,307 442,307 C305,307 201.5,408 201.5,541 C201.5,674 305,773 442,773 C505,773 562,750 602.5,710 V570 H520"/>
+      <path pathLength="1" d="M465.5,300 V154 H610 C715,154 794.5,235 794.5,345 C794.5,415 742,478 668,508"/>
+      <path pathLength="1" d="M672,572 C746,600 794.5,665 794.5,740 C794.5,845 712,924 612,924 H465.5 V782"/>
+      <circle cx="827.5" cy="890" r="31"/>
+    </svg>
+    <span class="loader-name">Gianluca Brito, product design</span>
+    <span class="loader-count">0</span>
+  </div>
+
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Gianluca Brito, página inicial">
+        <svg class="brand-mark" viewBox="170 125 710 830" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M602.5,372 C565,328 508,307 442,307 C305,307 201.5,408 201.5,541 C201.5,674 305,773 442,773 C505,773 562,750 602.5,710 V570 H520"/>
+          <path d="M465.5,300 V154 H610 C715,154 794.5,235 794.5,345 C794.5,415 742,478 668,508"/>
+          <path d="M672,572 C746,600 794.5,665 794.5,740 C794.5,845 712,924 612,924 H465.5 V782"/>
+          <circle cx="827.5" cy="890" r="34"/>
+        </svg>
+        <span class="brand-word" aria-hidden="true">
+          <span class="brand-name"><b>gianluca</b>brito<i>.</i></span>
+          <span class="brand-sub">product design</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="./#projetos">Projetos</a>
+        <a href="./#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a class="nav-cv" href="assets/curriculo-gianluca-brito.pdf" target="_blank" rel="noopener">Currículo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <article>
+      <header class="case-hero">
+        <div class="wrap">
+          <a class="back" href="./">Voltar para o início</a>
+          <h1 class="case-title" aria-label="Comanda Fácil">
+            <span class="line" aria-hidden="true"><span>Comanda</span></span>
+            <span class="line" aria-hidden="true"><span>Fácil</span></span>
+          </h1>
+          <div class="case-intro">
+            <p class="lede">Comanda digital para restaurante, bar e lanchonete. Um pedido sai do celular do garçom, chega na cozinha com som e fecha no caixa, sem papel no caminho.</p>
+            <dl class="case-meta">
+              <div><dt>Papel</dt><dd>Product design, do requisito à interface</dd></div>
+              <div><dt>Período</dt><dd>2025–2026</dd></div>
+              <div><dt>Plataforma</dt><dd>Web responsivo: celular, tablet e computador</dd></div>
+              <div><dt>Ferramentas</dt><dd>Figma</dd></div>
+              <div><dt>Produto</dt><dd><a class="u-link" href="https://comandafacilbr.com.br" target="_blank" rel="noopener">comandafacilbr.com.br</a></dd></div>
+            </dl>
+          </div>
+        </div>
+      </header>
+
+      <div class="wrap">
+        <div class="case-cover">
+          <div class="project-stage" data-reveal data-parallax-host>
+            <div class="browser" data-speed="0.12">
+              <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>app.comandafacilbr.com.br/comandas</em></div>
+              <img src="assets/comanda/print-comandas-1000.webp"
+                   srcset="assets/comanda/print-comandas-1000.webp 1000w, assets/comanda/print-comandas-1920.webp 1920w"
+                   sizes="(max-width: 900px) 84vw, 70vw" width="1000" height="625"
+                   alt="Comanda aberta com itens, taxa de serviço, saldo e registro de pagamento">
+            </div>
+            <img class="phone" data-speed="-0.4" src="assets/comanda/print-delivery-cardapio.webp" width="520" height="1125"
+                 alt="Cardápio digital no celular do cliente">
+          </div>
+        </div>
+
+        <section class="block">
+          <h2>O problema</h2>
+          <div class="block-body">
+            <p class="big">Em restaurante pequeno, o pedido ainda vive no papel. E papel não avisa ninguém.</p>
+            <ul class="bullets">
+              <li>O garçom anota na mesa e leva até a cozinha. Para saber se o prato saiu, volta lá e pergunta.</li>
+              <li>O item pedido depois se perde, ou é feito duas vezes.</li>
+              <li>No fim da noite, uma conta dividida entre Pix, cartão e dinheiro vira conta de cabeça.</li>
+              <li>Os sistemas que existem custam caro, cobram por pedido ou são software de escritório adaptado para restaurante.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>O objetivo</h2>
+          <div class="block-body">
+            <p class="big">Um sistema que abre no navegador de qualquer aparelho, que o garçom aprende num turno e que coloca salão, cozinha e caixa olhando a mesma informação ao mesmo tempo.</p>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>Um pedido, quatro paradas</h2>
+          <div class="block-body">
+            <p>A decisão central foi tratar cada comanda como um objeto com quatro estados, e dar uma cor a cada um. A cor aparece na borda do card, no título da coluna e nas abas do celular, sempre igual. Quem está no salão, na cozinha ou no caixa olha a tela e sabe na hora em que pé está cada mesa.</p>
+          </div>
+          <ol class="flow">
+            <li><span class="status">Aberto</span><h3>O garçom lança o pedido</h3><p>Abre a comanda pela mesa ou pelo nome do cliente, escolhe os itens numa lista com busca e deixa observações como “sem cebola”.</p></li>
+            <li><span class="status">Produção</span><h3>A cozinha recebe e começa</h3><p>O pedido aparece na tela da cozinha com um toque sonoro. Item acrescentado depois chega marcado.</p></li>
+            <li><span class="status">Pronto</span><h3>O salão fica sabendo</h3><p>Um toque em “Marcar como pronto” e a comanda muda de cor no celular do garçom. Acabou a ida à cozinha só para perguntar.</p></li>
+            <li><span class="status">Finalizada</span><h3>A conta fecha certinha</h3><p>Pagamentos em partes, em qualquer forma. O sistema mostra quanto falta e fecha sozinho quando o saldo chega a zero.</p></li>
+          </ol>
+        </section>
+
+        <section class="block" aria-labelledby="telas">
+          <h2 id="telas">As telas</h2>
+          <div class="block-body">
+            <p>Quatro telas cobrem a operação inteira. Clique em qualquer uma para ver em tamanho real.</p>
+          </div>
+        </section>
+
+        <figure class="screen">
+          <div class="screen-img" data-reveal>
+            <button class="zoom" type="button" data-full="assets/comanda/print-comandas-quadro-1920.webp" aria-label="Ampliar tela de comandas">
+              <img src="assets/comanda/print-comandas-quadro-1000.webp" srcset="assets/comanda/print-comandas-quadro-1000.webp 1000w, assets/comanda/print-comandas-quadro-1920.webp 1920w" sizes="(max-width: 1440px) 94vw, 1344px" width="1000" height="597" loading="lazy" alt="Tela de comandas em quatro colunas: Aberto, Produção, Pronto e Finalizadas">
+            </button>
+          </div>
+          <figcaption><strong>Comandas</strong>O salão inteiro em quatro colunas. Busca por mesa ou cliente, som liga e desliga num toque, e a tecla N abre uma comanda nova para quem está no computador do caixa.</figcaption>
+        </figure>
+
+        <figure class="screen">
+          <div class="screen-pair">
+            <div data-reveal>
+              <button class="zoom" type="button" data-full="assets/comanda/print-cozinha-1920.webp" aria-label="Ampliar tela da cozinha">
+                <img src="assets/comanda/print-cozinha-1000.webp" width="1000" height="597" loading="lazy" alt="Tela da cozinha com pedidos item por item">
+              </button>
+            </div>
+            <div data-reveal>
+              <button class="zoom" type="button" data-full="assets/comanda/print-comandas-1920.webp" aria-label="Ampliar tela de pagamento">
+                <img src="assets/comanda/print-comandas-1000.webp" width="1000" height="625" loading="lazy" alt="Comanda aberta com saldo e registro de pagamento">
+              </button>
+            </div>
+          </div>
+          <figcaption><strong>Cozinha e pagamento</strong>A cozinha tem uma tela só dela, pensada para ficar num tablet com o som ligado: marca item por item e, quando tudo fica pronto, o salão é avisado. No pagamento, itens, observações, taxa de 10% e saldo ficam na mesma tela, com divisão entre formas de pagamento e impressão sem sair dali.</figcaption>
+        </figure>
+
+        <figure class="screen">
+          <div class="screen-img" data-reveal>
+            <button class="zoom" type="button" data-full="assets/comanda/print-dashboard-1920.webp" aria-label="Ampliar dashboard">
+              <img src="assets/comanda/print-dashboard-1000.webp" srcset="assets/comanda/print-dashboard-1000.webp 1000w, assets/comanda/print-dashboard-1920.webp 1920w" sizes="(max-width: 1440px) 94vw, 1344px" width="1000" height="625" loading="lazy" alt="Dashboard com faturamento, ticket médio e vendas por horário">
+            </button>
+          </div>
+          <figcaption><strong>Dashboard</strong>Para o dono: quanto entrou, ticket médio, vendas por horário e por forma de pagamento, os itens que mais saíram e quantas mesas cada garçom atendeu. A comparação com o período anterior fica ao lado de cada número.</figcaption>
+        </figure>
+
+        <section class="block">
+          <div class="waiter">
+            <div class="waiter-phone" data-reveal>
+              <button class="zoom" type="button" aria-label="Ampliar tela do celular do garçom">
+                <img src="assets/comanda/print-celular-comandas.webp" width="520" height="1125" loading="lazy" alt="Comandas no celular do garçom, com abas por status e botão de nova comanda">
+              </button>
+            </div>
+            <div class="waiter-notes">
+              <h3>Feito para o celular do garçom</h3>
+              <ul class="bullets">
+                <li>O botão verde de nova comanda fica onde o polegar alcança. Abrir uma comanda leva três passos.</li>
+                <li>Abas por status com contador e menu embaixo, para usar com uma mão enquanto a outra segura a bandeja.</li>
+                <li>Dá para salvar na tela inicial e usar como aplicativo, sem instalar nada.</li>
+                <li>O garçom entra com o próprio login e vê só as comandas. Faturamento, cardápio e equipe ficam com o administrador.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>Delivery pelo link</h2>
+          <div class="block-body">
+            <p>A segunda fase levou o sistema até o cliente final. Ele abre o link da loja, monta o pedido no celular e envia, sem baixar aplicativo nem criar conta. O pedido entra na mesma tela de comandas, separado das mesas por um código curto e o ícone da moto.</p>
+          </div>
+          <div class="phones">
+            <figure data-reveal>
+              <button class="zoom" type="button" aria-label="Ampliar cardápio"><img src="assets/comanda/print-delivery-cardapio.webp" width="520" height="1125" loading="lazy" alt="Cardápio com categorias, busca, horário e taxa de entrega"></button>
+              <figcaption>Abre o link e vê o cardápio.</figcaption>
+            </figure>
+            <figure data-reveal>
+              <button class="zoom" type="button" aria-label="Ampliar escolha de sabores"><img src="assets/comanda/print-delivery-pizza.webp" width="520" height="1125" loading="lazy" alt="Pizza meio a meio com dois sabores marcados"></button>
+              <figcaption>Monta a pizza meio a meio, com borda e adicionais.</figcaption>
+            </figure>
+            <figure data-reveal>
+              <button class="zoom" type="button" aria-label="Ampliar entrega e pagamento"><img src="assets/comanda/print-delivery-finalizar.webp" width="520" height="1125" loading="lazy" alt="Entrega e pagamento com bairro, endereço e Pix"></button>
+              <figcaption>Escolhe entrega ou retirada e como vai pagar.</figcaption>
+            </figure>
+            <figure data-reveal>
+              <button class="zoom" type="button" aria-label="Ampliar pagamento com Pix"><img src="assets/comanda/print-delivery-pix.webp" width="520" height="1125" loading="lazy" alt="Pedido enviado com QR Code do Pix no valor exato"></button>
+              <figcaption>Paga no Pix com o QR Code no valor exato.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <figure class="screen">
+          <div class="screen-img" data-reveal>
+            <button class="zoom" type="button" data-full="assets/comanda/print-delivery-sistema-1920.webp" aria-label="Ampliar novo pedido do delivery">
+              <img src="assets/comanda/print-delivery-sistema-1000.webp" srcset="assets/comanda/print-delivery-sistema-1000.webp 1000w, assets/comanda/print-delivery-sistema-1920.webp 1920w" sizes="(max-width: 1440px) 94vw, 1344px" width="1000" height="625" loading="lazy" alt="Novo pedido do delivery aguardando Aceitar ou Recusar na tela de comandas">
+            </button>
+          </div>
+          <figcaption><strong>O pedido chega na loja</strong>Com som, mostrando itens, endereço e forma de pagamento antes de aceitar. Aceitar ou recusar já avisa o cliente no WhatsApp, e o pedido aceito segue direto para a cozinha.</figcaption>
+        </figure>
+
+        <section class="block">
+          <h2>Decisões de detalhe</h2>
+          <div class="block-body">
+            <p>Restaurante cheio não perdoa tela ambígua. Estes detalhes vieram da rotina de quem atende mesa.</p>
+          </div>
+          <div class="decisions">
+            <div><h3>Som com significado</h3><p>Dois bipes para pedido novo, um bipe agudo quando alguém acrescenta item numa comanda que já estava lá. A cozinha não precisa ficar olhando a tela.</p></div>
+            <div><h3>Item novo marcado</h3><p>Quando o cliente pede mais, o item chega destacado na cozinha, para ninguém fazer o prato duas vezes.</p></div>
+            <div><h3>Pagamento em partes</h3><p>Pix, dinheiro, débito ou crédito, quantas vezes precisar. O saldo fica sempre visível e a comanda fecha quando ele chega a zero.</p></div>
+            <div><h3>Self-service por quilo</h3><p>O produto por quilo pede o peso e o valor sai calculado. Sem calculadora no balcão.</p></div>
+            <div><h3>Preço sem máscara chata</h3><p>No cadastro do cardápio, a pessoa digita só os números e o sistema formata o valor. O preço é editado na própria linha.</p></div>
+            <div><h3>Tempo real em todo aparelho</h3><p>Mudou no celular do garçom, aparece no tablet da cozinha e no computador do caixa no mesmo instante, sem recarregar a página.</p></div>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>Onde está hoje</h2>
+          <div class="block-body">
+            <p class="big">O Comanda Fácil está no ar, atendendo restaurantes, bares, lanchonetes, self-services e food trucks, com mensalidade fixa e sem taxa por pedido.</p>
+            <p><a class="u-link" href="https://comandafacilbr.com.br" target="_blank" rel="noopener">Conhecer o produto em comandafacilbr.com.br</a></p>
+          </div>
+        </section>
+
+        <nav class="next" aria-label="Continuar">
+          <p>Mais estudos de caso em breve.</p>
+          <a href="./">Voltar para o início</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="contact" id="contato">
+    <div class="wrap">
+      <h2 class="contact-title">Tem um produto para desenhar? Vamos conversar.</h2>
+      <a class="contact-mail" href="mailto:gianbrito10@gmail.com">gianbrito10@gmail.com</a>
+      <ul class="contact-links">
+        <li><a class="u-link" href="https://wa.me/5588999213150" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a class="u-link" href="assets/curriculo-gianluca-brito.pdf" target="_blank" rel="noopener">Currículo em PDF</a></li>
+      </ul>
+      <div class="contact-foot">
+        <span class="lockup" aria-label="Gianluca Brito, product design">
+          <svg viewBox="170 125 710 830" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M602.5,372 C565,328 508,307 442,307 C305,307 201.5,408 201.5,541 C201.5,674 305,773 442,773 C505,773 562,750 602.5,710 V570 H520"/>
+            <path d="M465.5,300 V154 H610 C715,154 794.5,235 794.5,345 C794.5,415 742,478 668,508"/>
+            <path d="M672,572 C746,600 794.5,665 794.5,740 C794.5,845 712,924 612,924 H465.5 V782"/>
+            <circle cx="827.5" cy="890" r="33"/>
+          </svg>
+          <span class="brand-word" aria-hidden="true">
+            <span class="brand-name"><b>gianluca</b>brito<i>.</i></span>
+            <span class="brand-sub">product design</span>
+          </span>
+        </span>
+        <span>© 2026 Gianluca Brito. Feito em Acopiara, Ceará.</span>
+        <a class="to-top u-link" href="#conteudo">Voltar ao topo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
