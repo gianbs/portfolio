@@ -441,6 +441,15 @@ html.is-loaded .case-title .line > span { transform: none; transition: transform
 .case-meta a { color: var(--anil); }
 @media (max-width: 900px) { .case-intro .lede, .case-meta { grid-column: 1 / -1; } }
 
+.summary {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter);
+  margin-top: clamp(2.5rem, 2rem + 2vw, 4rem);
+  padding-top: 1.25rem; border-top: 1px solid var(--ink);
+}
+.summary dt { font-size: var(--fs-sm); font-weight: 600; color: var(--anil); margin-bottom: .45rem; }
+.summary dd { font-family: var(--display); font-size: var(--fs-md); line-height: 1.4; letter-spacing: -0.01em; color: var(--ink); max-width: 34ch; }
+@media (max-width: 800px) { .summary { grid-template-columns: 1fr; gap: 1.5rem; } }
+
 .case-cover { margin-top: clamp(1rem, .5rem + 2vw, 2rem); }
 .case-cover .project-stage { aspect-ratio: 16 / 9; }
 
