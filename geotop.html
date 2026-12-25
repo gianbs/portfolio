@@ -66,7 +66,7 @@
             <span class="line" aria-hidden="true"><span>GeoTop</span></span>
           </h1>
           <div class="case-intro">
-            <p class="lede">App para engenheiros e agrimensores medirem terrenos no campo, mesmo sem sinal, e saírem de lá com o memorial descritivo pronto para o cartório.</p>
+            <p class="lede">App para engenheiros e agrimensores medirem terrenos no campo, mesmo sem sinal, e saírem de lá com o memorial, a planta e os arquivos do levantamento prontos.</p>
             <dl class="case-meta">
               <div><dt>Tipo</dt><dd>Projeto pessoal, sem relação com meu empregador atual</dd></div>
               <div><dt>Papel</dt><dd>Discovery e delivery: pesquisa com o cliente, UX, UI e testes de usabilidade</dd></div>
@@ -79,7 +79,7 @@
           <dl class="summary" aria-label="Resumo do projeto">
             <div><dt>Problema</dt><dd>Medir um terreno e chegar ao memorial aceito no cartório passava por GPS, planilha e editor de texto, com chance de erro a cada troca. E no campo nem sempre tem sinal.</dd></div>
             <div><dt>Meu papel</dt><dd>Discovery e delivery: entrevistas e requisitos com o cliente, protótipo no Figma, teste de interface, teste de usabilidade em campo e a interface final do app.</dd></div>
-            <div><dt>Resultado</dt><dd>Versão 1.0 que mede sem internet e gera memorial em PDF ou DOCX e arquivos CSV e KML no próprio celular, com quatro mudanças que vieram dos testes.</dd></div>
+            <div><dt>Resultado</dt><dd>Versão 1.1 que mede sem internet e gera cinco documentos no próprio celular, do memorial à anuência dos vizinhos, além de KML, KMZ, Excel e CSV.</dd></div>
           </dl>
         </div>
       </header>
@@ -89,7 +89,7 @@
           <div class="project-stage project-stage--geo" data-reveal data-parallax-host>
             <div class="gphone gphone--a" data-speed="0.18"><img src="assets/geotop/home.webp" width="540" height="1200" alt="Tela inicial com levantamentos e primeiros passos"></div>
             <div class="gphone gphone--b" data-speed="-0.25"><img src="assets/geotop/map.webp" width="540" height="1200" alt="Perímetro do terreno marcado sobre imagem de satélite"></div>
-            <div class="gphone gphone--c" data-speed="0.18"><img src="assets/geotop/dados.webp" width="540" height="1200" alt="Memorial descritivo gerado a partir dos vértices"></div>
+            <div class="gphone gphone--c" data-speed="0.18"><img src="assets/geotop/aba-dados.webp" width="540" height="1200" alt="Aba Dados com exportação de pontos e documentos"></div>
           </div>
         </div>
 
@@ -228,15 +228,57 @@
           </div>
           <div class="phone-row">
             <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar confrontantes"><img src="assets/geotop/limites.webp" width="540" height="1200" loading="lazy" alt="Lista de trechos do perímetro com confrontantes coloridos"></button><figcaption><strong>Confrontantes</strong>Toque nos trechos, um ou vários, e diga com quem confrontam. Cada vizinho ganha uma cor no croqui.</figcaption></figure>
-            <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar memorial"><img src="assets/geotop/dados.webp" width="540" height="1200" loading="lazy" alt="Memorial descritivo montado automaticamente"></button><figcaption><strong>Memorial descritivo</strong>O texto se monta sozinho a partir dos vértices e confrontantes, em PDF para imprimir ou DOCX para editar.</figcaption></figure>
+            <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar memorial"><img src="assets/geotop/memorial.webp" width="540" height="1200" loading="lazy" alt="Memorial descritivo montado automaticamente"></button><figcaption><strong>Memorial descritivo</strong>O texto se monta sozinho a partir dos vértices e confrontantes, em PDF para imprimir ou Word para editar.</figcaption></figure>
             <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar mapas offline"><img src="assets/geotop/mapas.webp" width="540" height="1200" loading="lazy" alt="Tela de mapas offline"></button><figcaption><strong>Mapas offline</strong>A região do levantamento é baixada antes de ir a campo, para o mapa funcionar sem sinal.</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>Versão 1.1: um levantamento, cinco documentos</h2>
+          <div class="block-body">
+            <p class="big">A primeira versão entregava o memorial. A 1.1 entrega o conjunto de documentos do levantamento.</p>
+            <p>Para isso, a aba Dados foi redesenhada. Antes ela abria direto no memorial. Agora separa duas intenções: levar os pontos para outro programa ou criar um documento. Cada opção diz em uma linha o que sai dela, para ninguém precisar gerar o arquivo e descobrir depois.</p>
+          </div>
+
+          <div class="finding">
+            <div class="finding-text">
+              <h3>O memorial se adapta ao caso</h3>
+              <dl>
+                <dt class="changed">Dois formatos</dt>
+                <dd>“Todos os pontos” descreve cada vértice, com azimute e distância. “Por lados” resume o imóvel por norte, sul, leste e oeste.</dd>
+                <dt class="changed">Texto editável, com volta</dt>
+                <dd>Dá para ajustar o texto no próprio app, seção por seção, e restaurar o original quando quiser.</dd>
+                <dt class="changed">Aviso quando algo fica velho</dt>
+                <dd>Se um vértice muda depois da edição, o app aponta quais seções do texto precisam de revisão.</dd>
+              </dl>
+            </div>
+            <div class="finding-shots">
+              <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar aba Dados"><img src="assets/geotop/aba-dados.webp" width="540" height="1200" loading="lazy" alt="Aba Dados com exportação de pontos e lista de documentos"></button><figcaption>Exportar ou criar documento</figcaption></figure>
+              <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar memorial por lados"><img src="assets/geotop/memorial-lados.webp" width="540" height="1200" loading="lazy" alt="Memorial descritivo no formato por lados"></button><figcaption>Memorial por lados</figcaption></figure>
+              <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar editor do memorial"><img src="assets/geotop/editar.webp" width="540" height="1200" loading="lazy" alt="Editor do memorial, dividido em seções"></button><figcaption>Edição por seção</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="sheets">
+            <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar planta em escala"><img src="assets/geotop/doc-planta.webp" width="910" height="1287" loading="lazy" alt="Exemplo de planta em escala em PDF gerado pelo GeoTop"></button><figcaption><strong>Planta em escala</strong>Desenho com medidas, confrontantes e norte.</figcaption></figure>
+            <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar quadro de áreas"><img src="assets/geotop/doc-areas.webp" width="910" height="1287" loading="lazy" alt="Exemplo de quadro de áreas em PDF gerado pelo GeoTop"></button><figcaption><strong>Quadro de áreas</strong>Azimute e distância de cada lado, e o total por vizinho.</figcaption></figure>
+            <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar planilha de coordenadas"><img src="assets/geotop/doc-coordenadas.webp" width="910" height="1287" loading="lazy" alt="Exemplo de planilha de coordenadas em PDF gerado pelo GeoTop"></button><figcaption><strong>Planilha de coordenadas</strong>UTM e latitude/longitude de cada ponto.</figcaption></figure>
+            <figure data-reveal><button class="zoom" type="button" aria-label="Ampliar anuência dos confrontantes"><img src="assets/geotop/doc-anuencia.webp" width="910" height="1287" loading="lazy" alt="Exemplo de anuência dos confrontantes em PDF gerado pelo GeoTop"></button><figcaption><strong>Anuência dos confrontantes</strong>Uma declaração por vizinho, só com a divisa em comum.</figcaption></figure>
+          </div>
+          <p class="sheets-note">PDFs gerados pelo app com dados fictícios. O quinto documento é o memorial, que também sai em Word.</p>
+
+          <div class="decisions">
+            <div><h3>Pontos no formato de cada programa</h3><p>Ao CSV do CAD e ao KML do Google Earth se juntaram o Excel, com ponto, X e Y em colunas, e o texto pronto para colar numa mensagem.</p></div>
+            <div><h3>Ir buscar um dado e voltar</h3><p>Quem sai do app para consultar uma matrícula ou um CCIR volta com o teclado aberto no mesmo campo.</p></div>
+            <div><h3>Bloqueio com explicação</h3><p>Sem área fechada, o app diz o que falta. Se há trecho sem confrontante, o botão Resolver leva direto a ele.</p></div>
           </div>
         </section>
 
         <section class="block">
           <h2>Onde está hoje</h2>
           <div class="block-body">
-            <p class="big">A versão 1.0 faz o caminho inteiro no celular: medir sem internet, atribuir confrontantes, gerar o memorial em PDF ou DOCX e exportar CSV, KML e KMZ, tudo processado no próprio aparelho.</p>
+            <p class="big">A versão 1.1 faz o caminho inteiro no celular: medir sem internet, atribuir confrontantes, criar os cinco documentos e exportar os pontos, tudo processado no próprio aparelho.</p>
+            <p>O app monta os textos e os desenhos. A conferência e a assinatura continuam sendo do responsável técnico.</p>
           </div>
         </section>
 
