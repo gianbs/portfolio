@@ -524,6 +524,7 @@ html.is-loaded .case-title .line > span { transform: none; transition: transform
   margin: clamp(2.5rem, 2rem + 2vw, 4rem) 0 0;
   display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); row-gap: 1rem;
 }
+.block > .screen { grid-column: 1 / -1; }
 .screen-img { grid-column: 1 / -1; }
 .screen figcaption { grid-column: 5 / span 7; color: var(--ink-2); max-width: 62ch; font-size: .98rem; }
 .screen figcaption strong { color: var(--ink); font-weight: 600; display: block; margin-bottom: .2rem; font-size: 1.05rem; }
@@ -615,6 +616,10 @@ html.is-loaded .case-title .line > span { transform: none; transition: transform
   background-size: 600px 240px;
 }
 .project-stage--geo::before { display: none; }
+.project-stage--plnet { background: #BFE8F7; }
+.project-stage--plnet::before { display: none; }
+.project-stage--plnet .browser { box-shadow: 0 40px 70px -28px rgba(10,60,90,.55), 0 0 0 1px rgba(22,24,29,.1); }
+.project-stage--plnet .phone { box-shadow: 0 36px 60px -20px rgba(10,60,90,.6); }
 .gphone {
   position: absolute; width: 21%;
   border-radius: clamp(14px, 2vw, 28px); overflow: hidden;
